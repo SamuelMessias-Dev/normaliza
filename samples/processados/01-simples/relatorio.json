@@ -1,0 +1,57 @@
+{
+  "id": "06e586ac4f579b487960e0729d9f3baa",
+  "status": "completed",
+  "message": null,
+  "profile": "academico",
+  "version": "1.0.0",
+  "changes": [
+    "Papel A4 e margens configurados no documento.",
+    "Formatação aplicada por tipo: seção (1), corpo (1).",
+    "Paginação inserida em campo PAGE, visível a partir da seção textual."
+  ],
+  "elements": {
+    "seção": 1,
+    "corpo": 1,
+    "imagens": 0,
+    "tabelas": 0,
+    "listas": 0,
+    "quebras de página": 0,
+    "seções do Word": 1,
+    "cabeçalhos": 0,
+    "rodapés": 0,
+    "estilos de parágrafo": 1,
+    "hiperlinks": 0,
+    "notas de rodapé": 0
+  },
+  "classifications": [
+    {
+      "paragraph": 1,
+      "kind": "seção",
+      "confidence": "alta",
+      "reason": "Estilo de título ou cabeçalho reconhecido"
+    },
+    {
+      "paragraph": 2,
+      "kind": "corpo",
+      "confidence": "média",
+      "reason": "Parágrafo de texto sem marcador estrutural"
+    }
+  ],
+  "warnings": [],
+  "pending": [],
+  "limitations": [
+    "A classificação é heurística. Revise os elementos ambíguos e as exigências da instituição.",
+    "O motor mantém as aspas originais e não reorganiza ou completa referências.",
+    "Tabelas, legendas em caixas de texto e estruturas avançadas requerem revisão visual."
+  ],
+  "integrity": {
+    "passed": true,
+    "original_blocks": 2,
+    "images": 0,
+    "tables": 0,
+    "footnote_references": 0,
+    "hyperlinks": 0
+  },
+  "pages": 1,
+  "elapsed_seconds": 1.714
+}

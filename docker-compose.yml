@@ -1,0 +1,39 @@
+services:
+  web:
+    build: ./apps/web
+    environment:
+      ENGINE_ORIGIN: http://engine:8000
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:3000"
+    networks: [default, documents]
+    depends_on:
+      engine:
+        condition: service_healthy
+    mem_limit: 384m
+  engine:
+    build:
+      context: .
+      dockerfile: services/document-engine/Dockerfile
+    environment:
+      MAX_UPLOAD_BYTES: "${MAX_UPLOAD_BYTES:-10485760}"
+      DOCUMENT_TTL_SECONDS: "${DOCUMENT_TTL_SECONDS:-3600}"
+      PDF_TIMEOUT_SECONDS: "${PDF_TIMEOUT_SECONDS:-45}"
+      MAX_JOBS: "${MAX_JOBS:-12}"
+      COOKIE_SECURE: "${COOKIE_SECURE:-false}"
+    networks: [documents]
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=320m,mode=1777
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    cpus: 1.5
+    pids_limit: 96
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+networks:
+  documents:
+    internal: true

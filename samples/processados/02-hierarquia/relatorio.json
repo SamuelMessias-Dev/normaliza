@@ -1,0 +1,92 @@
+{
+  "id": "a7c2bd04366ef1fbc043cc66a30a7161",
+  "status": "completed",
+  "message": null,
+  "profile": "academico",
+  "version": "1.0.0",
+  "changes": [
+    "Papel A4 e margens configurados no documento.",
+    "Formatação aplicada por tipo: seção (2), corpo (4), subseção (1).",
+    "Capa adicionada com os dados informados.",
+    "Folha de rosto adicionada com os dados informados.",
+    "Campo nativo de sumário inserido.",
+    "Paginação inserida em campo PAGE, visível a partir da seção textual.",
+    "Campos de sumário atualizados na cópia usada para renderizar o PDF."
+  ],
+  "elements": {
+    "seção": 2,
+    "corpo": 4,
+    "subseção": 1,
+    "imagens": 0,
+    "tabelas": 0,
+    "listas": 0,
+    "quebras de página": 0,
+    "seções do Word": 1,
+    "cabeçalhos": 0,
+    "rodapés": 0,
+    "estilos de parágrafo": 4,
+    "hiperlinks": 0,
+    "notas de rodapé": 0
+  },
+  "classifications": [
+    {
+      "paragraph": 1,
+      "kind": "seção",
+      "confidence": "alta",
+      "reason": "Estilo de título ou cabeçalho reconhecido"
+    },
+    {
+      "paragraph": 2,
+      "kind": "corpo",
+      "confidence": "média",
+      "reason": "Parágrafo de texto sem marcador estrutural"
+    },
+    {
+      "paragraph": 3,
+      "kind": "subseção",
+      "confidence": "alta",
+      "reason": "Estilo de título ou cabeçalho reconhecido"
+    },
+    {
+      "paragraph": 4,
+      "kind": "corpo",
+      "confidence": "média",
+      "reason": "Parágrafo de texto sem marcador estrutural"
+    },
+    {
+      "paragraph": 5,
+      "kind": "corpo",
+      "confidence": "média",
+      "reason": "Parágrafo de texto sem marcador estrutural"
+    },
+    {
+      "paragraph": 6,
+      "kind": "seção",
+      "confidence": "alta",
+      "reason": "Estilo de título ou cabeçalho reconhecido"
+    },
+    {
+      "paragraph": 7,
+      "kind": "corpo",
+      "confidence": "média",
+      "reason": "Parágrafo de texto sem marcador estrutural"
+    }
+  ],
+  "warnings": [],
+  "pending": [],
+  "limitations": [
+    "A classificação é heurística. Revise os elementos ambíguos e as exigências da instituição.",
+    "O motor mantém as aspas originais e não reorganiza ou completa referências.",
+    "Tabelas, legendas em caixas de texto e estruturas avançadas requerem revisão visual."
+  ],
+  "integrity": {
+    "passed": true,
+    "original_blocks": 7,
+    "images": 0,
+    "tables": 0,
+    "footnote_references": 0,
+    "hyperlinks": 0
+  },
+  "pages": 4,
+  "elapsed_seconds": 1.351
+}

@@ -1,0 +1,40 @@
+{
+  "id": "academico",
+  "name": "Acadêmico geral",
+  "version": "2.0.0",
+  "paper_cm": [
+    21,
+    29.7
+  ],
+  "margins_cm": {
+    "top": 3,
+    "left": 3,
+    "bottom": 2,
+    "right": 2
+  },
+  "fonts": [
+    "Times New Roman",
+    "Arial"
+  ],
+  "body_pt": 12,
+  "body_spacing": 1.5,
+  "first_line_cm": 1.25,
+  "quote_indent_cm": 4,
+  "small_pt": 10,
+  "page_number_from_top_cm": 2,
+  "institutional": {
+    "text_color": "000000",
+    "primary_page_break": {
+      "compacto": false,
+      "completo": true
+    },
+    "reference_gap_pt": 12,
+    "cover_title_space_pt": 118,
+    "cover_city_space_pt": 100,
+    "table_border_pt": 0.5,
+    "heading_before_pt": 12,
+    "heading_after_pt": 6,
+    "long_quote_min_lines": 4,
+    "cover_bottom_safety_pt": 28
+  }
+}
